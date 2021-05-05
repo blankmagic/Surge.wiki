@@ -5,8 +5,8 @@ Surge 核心的功能由配置文件（Profile）所控制，当遇到一些特�
 
 每个段落的配置行分别有其特定的语法，如 [General]、[Replica]、[MITM] 段是简单的 key = value 的形式
 
-[General]
-key = value
+`[General]`
+`key = value`
 在这几个段里，配置行的先后顺序并无影响。但是在如 [Rule] 等段中，配置行的上下顺序非常重要。
 
 配置文件的分类
